@@ -11,6 +11,9 @@
 // 최종적으로는 모두 0으로 만들어져 min을 선택
 // N이 홀수라면, 1023이 한 번 나와서 max를 선택한다
 
+// 1R		2R		3R		4R		5R
+// 1023		1023	1023	1023	1023
+
 #include <iostream>
 
 using namespace std;
